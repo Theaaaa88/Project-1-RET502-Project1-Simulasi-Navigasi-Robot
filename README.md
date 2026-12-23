@@ -23,12 +23,15 @@ config/bridge.yaml	Jembatan data antara Gazebo dan ROS 2
 rviz/sim.rviz	Tampilan RViz
 
 Lintasan yang digunakan berbentuk area persegi panjang dengan beberapa jalur dan objek berwarna merah, hijau, serta balok biru dan hijau. Lintasan ini digunakan sebagai area pengujian pergerakan robot, pengambilan objek, dan pendeteksian rintangan.
+
 <img width="345" height="309" alt="image" src="https://github.com/user-attachments/assets/786711e6-fbe4-4070-9034-b50078fc2f24" />
 
 Gazebo digunakan untuk menampilkan lingkungan simulasi, termasuk lintasan, robot, dan objek yang ada di sekitarnya. Sementara itu, RViz digunakan untuk memantau pergerakan robot, visualisasi sensor, serta hasil pendeteksian objek selama simulasi berlangsung. 
+
 <img width="476" height="267" alt="image" src="https://github.com/user-attachments/assets/ba5ff27b-0afe-47b4-8f60-cd35db45234d" />
 
 Bola berwarna merah dan hijau digunakan sebagai objek penghalang (obstacle) pada lintasan. Robot mendeteksi keberadaan objek tersebut melalui sistem sensor atau kamera, kemudian menggunakan informasi tersebut sebagai acuan untuk menghindari rintangan saat bergerak.
+
 <img width="473" height="266" alt="image" src="https://github.com/user-attachments/assets/014c0f13-4fa9-4272-9e77-549f3ddc85c5" />
 
 Berdasarkan hasil simulasi, robot berhasil mendeteksi dan menampilkan balok biru melalui tampilan kamera di RViz. Hasil tangkapan tersebut menunjukkan bahwa sistem kamera dapat mengenali objek berwarna biru sebagai target. 
