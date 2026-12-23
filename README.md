@@ -1,4 +1,4 @@
-# Simulasi Autonomous Mobile Robot di Gazebo + ROS 2 + RViz
+# Middle Semester Exam
 
 Project ini adalah simulasi robot mobile berbasis ROS 2 dengan Gazebo Harmonic dan RViz2. Fokus utamanya adalah robot kotak kecil dengan kamera yang bergerak di lapangan simulasi, mendeteksi bola berwarna hijau dan merah, lalu memilih jalur/gerbang yang benar untuk melewatinya sambil menghindari rintangan.
 
