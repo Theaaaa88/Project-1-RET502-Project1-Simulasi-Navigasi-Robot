@@ -35,9 +35,11 @@ Berdasarkan hasil simulasi, robot berhasil mendeteksi dan menampilkan balok biru
 <img width="475" height="267" alt="image" src="https://github.com/user-attachments/assets/64a49c52-bfcd-41dd-8e39-d6ded3ff18b5" />
 
 Robot juga berhasil mendeteksi balok hijau melalui kamera. Hasil tangkapan ditampilkan pada panel RViz sehingga proses pengenalan objek berwarna hijau dapat dipantau selama simulasi.
+
 <img width="474" height="267" alt="image" src="https://github.com/user-attachments/assets/8ccff079-f2aa-4e0a-bad5-1ac6158d82b8" />
 
 Pada tahap akhir, robot diarahkan menuju titik tujuan atau area finish yang telah ditentukan. Robot diharapkan berhenti setelah mencapai titik tersebut sebagai tanda bahwa proses navigasi dan simulasi telah selesai.
+
 <img width="474" height="267" alt="image" src="https://github.com/user-attachments/assets/7219e798-99fc-4480-baa5-5bcd5c869915" />
 
  Video Demo Project https://drive.google.com/file/d/1QOmnj2tdeXpENKIcvgDpL35xbAwFSBEa/ view?usp=drive_link
